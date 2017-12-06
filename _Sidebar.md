@@ -3,6 +3,8 @@
 
 [[Environment]]
 
+[[Installation]]
+
 # Dependencies
 [[QlikBot]]
 
