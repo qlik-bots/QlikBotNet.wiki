@@ -1,9 +1,8 @@
 # Overview
-[[Quick start]]
+[[Installation]]
 
 [[Environment]]
 
-[[Installation]]
 
 # Dependencies
 [[QlikBot]]
