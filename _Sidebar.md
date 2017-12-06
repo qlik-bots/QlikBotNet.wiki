@@ -1,30 +1,33 @@
 # Overview
 [[Quick start]]
 
-[[Browser benefits]]
+[[Environment]]
 
-[[Features]]
+# Dependencies
+[[QlikBot]]
 
-[[Examples]]
+[[QlikConsersationService]]
 
-# Test design
-[[Interfaces]]
+[[QlikLog]]
 
-[[XML specification]]
+[[QlikNLP]]
 
-[[Test_create tool]]
+[[QlikSenseEasy]]
 
-[[Pooling tests]]
+[[QlikTelegram]]
 
-# Running a test
-[[Local test]]
+# Class description
+[[QlikBot]]
 
-[[Remote test]]
+[[QlikConsersationService]]
 
-[[Sample rate]]
+[[QlikLog]]
+
+[[QlikNLP]]
+
+[[QlikSenseEasy]]
+
+[[QlikTelegram]]
 
 # Other
-
-[[Analysis and diagnostics]]
-
-[[Troubleshooting]]
+[[Copyright]]
