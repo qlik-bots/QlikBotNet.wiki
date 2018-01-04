@@ -5,17 +5,17 @@
 
 
 # Dependencies
-[[QlikBot]]
+[[QlikBot-dep]]
 
-[[QlikConsersationService]]
+[[QlikConsersationService-dep]]
 
-[[QlikLog]]
+[[QlikLog-dep]]
 
-[[QlikNLP]]
+[[QlikNLP-dep]]
 
-[[QlikSenseEasy]]
+[[QlikSenseEasy-dep]]
 
-[[QlikTelegram]]
+[[QlikTelegram-dep]]
 
 # Class description
 [[QlikBot]]
