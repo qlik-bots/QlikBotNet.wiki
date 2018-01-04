@@ -6,10 +6,28 @@ After it receives a message, it passes the message to QlikNLP for interpretation
 
 # TelegramConversation namespace
 ## TelegramConversation.cs 
-### ResponseAction enum class
-### ResponseOption class
-### Response class
-### TelegramConversation class
+### public enum ResponseAction
+None, OpenApp, ShowKPI, ShowDimension, ShowMeasure, ShowSheet, ShowStory.
+###  public class ResponseOptions
+Contains title, ID and response action.
+### public class Response
+Response object. Contains text message, NLP prediction object, Qlik sense object etc. This is the final form of response before being passed back to telegram class and sent to user as message.
+### TelegramConversation.TelegramConversation(string ApiAiKey, string Language = "Spanish")
+### TelegramConversation.TelegramConversation(string LuisURL, string LuisAppID, string LuisKey)
+### TelegramConversation.ReplySync(string inText, QSUser Usr)
+### TelegramConversation.Reply(string inText, QSUser Usr)
+### TelegramConversation.ProcessAction(QSUser Usr, ResponseAction Action, string Value)
+### TelegramConversation.ShowAMeasure(string MeasureName, QSUser Usr)
+### TelegramConversation.
+### TelegramConversation.
+### TelegramConversation.
+### TelegramConversation.
+### TelegramConversation.
+### TelegramConversation.
+### TelegramConversation.
+### TelegramConversation.
+### TelegramConversation.
+### TelegramConversation.
 
 ## Users.cs
 ## QSUsers
