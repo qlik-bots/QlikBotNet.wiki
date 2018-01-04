@@ -1,3 +1,11 @@
 ### System;
+### System.IO;
+### System.Linq;
+### System.Threading.Tasks;
+### System.Collections.Generic;
+### System.Globalization;
+### System.Threading;
+### System.Configuration;
+### System.Diagnostics;
 ### QlikNLP;
 ### QlikSenseEasy;
