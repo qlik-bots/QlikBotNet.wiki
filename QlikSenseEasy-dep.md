@@ -1,0 +1,9 @@
+### System;
+### System.IO;
+### System.Collections.Generic;
+### System.Linq;
+### NinjaNye.SearchExtensions;
+### Qlik.Engine;
+### Qlik.Sense.Client;
+### Qlik.Sense.Client.Visualizations;
+### Qlik.Sense.Client.Visualizations.Components;
