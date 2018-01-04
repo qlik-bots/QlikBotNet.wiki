@@ -1,0 +1,9 @@
+### System;
+### System.Collections.Generic;
+### System.Linq;
+### System.Text;
+### System.Threading.Tasks;
+### System.Net.Http;
+### ApiAiSDK;
+### ApiAiSDK.Model;
+### Newtonsoft.Json.Linq;
