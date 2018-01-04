@@ -1,0 +1,1 @@
+This is a Qlik sense helper name space. It takes care of all conversation between the bot and Qlik sense server.
